@@ -1,20 +1,20 @@
 <!doctype html>
-
 <html lang="es">
   <head>
     <meta charset="utf-8" />
-    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>¿Quiénes somos? - Masmigrar</title>
     <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Poppins:wght@400;600&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap"
       rel="stylesheet"
     />
-    <link href="estilos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="estilos.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
     <div class="top wrap">
       <a class="logo" href="index.html"
-        ><img alt="Masmigrar Consulting Migratorio" src="img/1111.png"
+        ><img src="img/1111.png" alt="Masmigrar Consulting Migratorio"
       /></a>
       <div>[Tu correo]<br />[Tu teléfono]</div>
     </div>
@@ -23,7 +23,7 @@
         <nav>
           <a href="index.html">Inicio</a><a href="blog.html">Blog</a
           ><a href="servicios.html">Servicios</a
-          ><a class="on" href="quienes.html">¿Quiénes somos?</a>
+          ><a href="quienes.html" class="on">¿Quiénes somos?</a>
         </nav>
         <a class="btn oro" href="asesorate.html">ASESÓRATE</a>
       </div>
@@ -45,14 +45,14 @@
       <section class="wrap dos">
         <div class="foto">
           <img
-            alt="Rafael Boadas Moy"
-            decoding="async"
             loading="lazy"
+            decoding="async"
+            src="img/FOTO-RAFA-2.png"
+            alt="Rafael Boadas Moy"
             onerror="
               this.parentNode.classList.add('sin');
               this.remove();
             "
-            src="img/FOTO-RAFA-2.png"
           /><span>img/FOTO-RAFA-2.png</span>
         </div>
         <div>
@@ -90,7 +90,7 @@
       </section>
     </main>
     <footer class="wrap">
-      <section class="contacto" id="contacto">
+      <section id="contacto" class="contacto">
         <h2>Contacto</h2>
         <p>
           Correo: [Tu correo]<br />Teléfono / WhatsApp: [Tu teléfono]<br />Redes sociales: [Tus
